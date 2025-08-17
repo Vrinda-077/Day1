@@ -1,0 +1,178 @@
+body{
+    height:100vh;
+}
+
+
+.nav{
+   display:flex;
+   align-items:center;
+   
+}
+header{
+ display:flex;
+ margin:0px;
+}
+.links{
+    margin-left:700px;
+    font-size:20px;
+   
+    
+}
+ul{
+    display:flex;
+}
+li{
+    list-style: none;
+    
+}
+#header-name{
+    font-size:45px;
+    margin:0px;
+}
+.portfolio-body{
+    display:flex;
+    padding:20px;
+    background-color: #0e0d0d;
+    
+}
+.image1{
+  width:353px;
+  height:420px;
+  margin-left:210px;  
+ border-radius:50%;
+}
+.myname{
+    font-size:40px;
+    padding-left:150px;
+    padding-top:70px;
+    
+    
+}
+span{
+    font-family:'Lucida Handwriting';
+}
+
+/* about page */
+
+.about-h{
+    
+    
+    font-size:200px;
+    margin-top:20px;
+    color:#151515;
+    
+    margin-bottom:0px;
+   text-align: center;
+
+}
+.about-image{
+    width:300px;
+    height:400px;
+    padding-left:300px;
+    margin-top:-65px;
+}
+.about-body{
+        display: flex;
+        
+}
+.about-body p{
+    padding-left:10%;
+    padding-right: 20%;
+    font-size: 20px;;
+}
+.service{
+    background-color: #0e0d0d;
+    margin-top:100px;
+}
+
+.serv{
+      display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+     padding-left: 180px;
+    
+}
+
+.serve-box{
+    border:3px solid rgb(173 173 173 / 40%);
+    box-shadow:2px 2px rgb(173 173 173 / 40%);
+    max-width:250px;
+    height:250px;
+    border-radius:15px;
+}
+.serve-box:hover{
+    background-color: #000000;
+}
+body{
+    background-color: black;
+    color:rgb(173 173 173 / 40%);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+a{
+    padding:10px;
+    color:rgba(236, 223, 223, 0.397);
+}
+
+/* skills page */
+.tech{
+    
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    margin-left:175px;
+}
+.tech-box{
+    border:3px solid rgba(236, 223, 223, 0.397);
+    box-shadow:2px 2px rgba(236, 223, 223, 0.397);
+     max-width:250px;
+    height:250px;
+    border-radius:15px;
+}
+
+
+
+/* contact me */
+input,textarea{
+    display:block;
+    margin:0 auto;
+    width:50%;
+    margin-top:10px;
+    background-color:transparent;
+    border:2px solid rgba(236, 223, 223, 0.397);
+
+}
+input{
+    height:40px;
+}
+.send-btn{
+margin-top:20px;
+width:135px;
+height:40px;
+font-size:25px;
+background-color: transparent;
+color:rgba(236, 223, 223, 0.397);
+border:2px solid rgba(236, 223, 223, 0.397);
+}
+.personal{
+    text-align: center;
+    color:rgba(236, 223, 223, 0.397);
+    font-size:20px;
+   
+}
+.pers{
+     margin-top:90px;
+}
+.send-btn{
+    cursor: pointer;
+}
+.ftr{
+    display: block;
+    margin-top: auto;
+    position: fixed;
+    width: 100%;
+    bottom: 0
+}
